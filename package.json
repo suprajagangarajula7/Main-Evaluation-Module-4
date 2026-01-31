@@ -4,7 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev" : "node index.js"
   },
   "repository": {
     "type": "git",
@@ -13,9 +14,12 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs",
+  "type": "module",
   "bugs": {
     "url": "https://github.com/suprajagangarajula7/Main-Evaluation-Module-4/issues"
   },
-  "homepage": "https://github.com/suprajagangarajula7/Main-Evaluation-Module-4#readme"
+  "homepage": "https://github.com/suprajagangarajula7/Main-Evaluation-Module-4#readme",
+  "dependencies": {
+    "express-rate-limit": "^8.2.1"
+  }
 }
